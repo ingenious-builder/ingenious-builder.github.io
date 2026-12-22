@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Выезд</title>
+<meta name="description" content="Все свободные машины автопарков Москвы на одной карте. Демо приложения, можно нажимать.">
+<meta name="theme-color" content="#0E0E10">
+<meta property="og:type" content="website"><meta property="og:title" content="Выезд: машина под такси сегодня">
+<meta property="og:description" content="Все свободные машины автопарков Москвы на одной карте. Демо, можно нажимать.">
+<meta property="og:url" content="https://ingenious-builder.github.io/vyezd/"><meta property="og:image" content="https://ingenious-builder.github.io/vyezd/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="f/favicon.ico">
+<style>
+@font-face{font-family:Unbounded;font-weight:500;src:url(f/Unbounded-Medium.ttf);font-display:swap}
+@font-face{font-family:Unbounded;font-weight:600;src:url(f/Unbounded-SemiBold.ttf);font-display:swap}
+@font-face{font-family:Manrope;font-weight:500;src:url(f/Manrope-Medium.ttf);font-display:swap}
+@font-face{font-family:Manrope;font-weight:700;src:url(f/Manrope-Bold.ttf);font-display:swap}
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:dark}
+body{margin:0;background:#0E0E10;color:#F3F3F1;font:500 17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+main{position:relative;min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:clamp(24px,5vw,80px);align-items:center;max-width:1280px;margin:auto;padding:28px 40px}
+main::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 55% at 32% 62%,#43444B,#222327 48%,#0E0E10);z-index:-1}
+.txt{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:8px 0}
+.logo{display:flex;align-items:center;gap:12px;font:500 26px/1 Unbounded,sans-serif;letter-spacing:-.055em}
+.logo svg{width:34px;height:34px;flex:none}
+h1{font:600 clamp(38px,5vw,68px)/1.04 Unbounded,sans-serif;letter-spacing:-.055em;margin:0;text-wrap:balance}
+.car{display:block;width:min(112%,86vh);margin:-3% 0 -3% -9%;height:auto}
+p{margin:0;max-width:34em;color:#D2D2D5}
+small{display:block;margin-top:12px;font-size:14px;line-height:1.5;color:#A3A3AA;max-width:44em}a{color:inherit}
+.get{display:inline-flex;align-items:center;min-height:52px;margin-top:18px;padding:0 26px;border-radius:26px;background:#F3F3F1;color:#0E0E10;font-weight:700;text-decoration:none}
+.ph{height:min(844px,calc(100vh - 56px));border-radius:54px;padding:8px;background:#000;box-shadow:0 0 0 1.5px #55565E,0 50px 100px rgba(0,0,0,.6)}
+iframe{display:block;border:0;width:100%;height:100%;border-radius:46px;background:#0E0E10}
+@media(max-width:900px){main{display:block;padding:0;height:100dvh;min-height:0}.txt{display:none}.ph{width:100%;height:100%;padding:0;border-radius:0;box-shadow:none}iframe{border-radius:0}}
+</style></head><body><main>
+<section class="txt">
+<div class="logo"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M62.500 16.200A36 36 0 1 0 83.800 37.500" stroke="#F3F3F1" stroke-width="12.5" fill="none"/><circle cx="85.5" cy="14.5" r="9.5" fill="#F2440F"/></svg>Выезд</div>
+<h1>Машина под такси. Сегодня</h1>
+<img class="car" src="hero.webp" width="1200" height="672" alt="Чёрный седан в студийном свете">
+<div><p>Все свободные машины автопарков Москвы на одной карте. Выберите, забронируйте на час, осмотрите и выезжайте на смену.</p>
+<a class="get" href="https://raw.githubusercontent.com/ingenious-builder/aruu/claude/eager-knuth-y1r4d4/vyezd/vyezd.apk">Скачать для Android</a>
+<small>Это демо, его можно нажимать. Парки, машины и телефоны вымышлены, цены близки к рынку, деньги не списываются. 3D-модели машин: <a href="https://vinish.dev/free-3d-models/realistic-cars">vinish.dev</a>, CC BY 4.0, изменены. Карта: © OpenStreetMap.</small></div>
+</section>
+<div class="ph"><iframe src="app.html" title="Приложение «Выезд»"></iframe></div>
+</main></body></html>
